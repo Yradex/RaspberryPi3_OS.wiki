@@ -6,12 +6,12 @@ RaspberryPi3_OS 是一个将 MIPS 模拟器中的修改版 JOS 操作系统移�
 
 * Ubuntu Desktop 14.04 x86
 * GNU based build toolchain
-* Raspberry Pi 3B (with ARMv8 BCM2837 Soc)
+* Raspberry Pi 3B (with ARMv8 BCM2837 SoC)
 
 ## 文档目录
 
 * 准备工作
-  * 部署交叉编译环境
+  * [部署交叉编译环境](https://github.com/Yradex/RaspberryPi3_OS/wiki/%E9%83%A8%E7%BD%B2%E4%BA%A4%E5%8F%89%E7%BC%96%E8%AF%91%E7%8E%AF%E5%A2%83)
 * 内核、Boot 和 printf
 * 内存管理
 * 进程与异常
