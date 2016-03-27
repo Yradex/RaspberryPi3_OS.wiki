@@ -1,6 +1,6 @@
-本文综述了 RPS 中 UART 和 GPIO 部分的底层架构，关于标准输出的顶层封装，请见。
+本文综述了 RPS 中 UART 和 GPIO 部分的底层架构，关于标准输出的顶层封装，请参见 [标准输出部分解析](https://github.com/Yradex/RaspberryPi3_OS/wiki/%E6%A0%87%E5%87%86%E8%BE%93%E5%87%BA%E9%83%A8%E5%88%86%E8%A7%A3%E6%9E%90)。
 
-UART 和 GPIO 部分分别声明在 uart.h 和 gpio.h 中。
+RPS 的 UART 和 GPIO 部分分别声明在 uart.h 和 gpio.h 中。
 
 如需查找 UART 及 GPIO 端口的在 树莓派3 上的具体位置，请参见 [树莓派3 UART 及 GPIO 针脚定义](https://github.com/Yradex/RaspberryPi3_OS/wiki/%E6%A0%91%E8%8E%93%E6%B4%BE3-UART-%E5%8F%8A-GPIO-%E9%92%88%E8%84%9A%E5%AE%9A%E4%B9%89)。
 
