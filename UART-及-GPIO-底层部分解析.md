@@ -1,4 +1,4 @@
-本文综述了 RPS 中 UART 和 GPIO 部分的底层架构，关于标准输出的顶层封装，请参见 [标准输出部分解析](https://github.com/Yradex/RaspberryPi3_OS/wiki/%E6%A0%87%E5%87%86%E8%BE%93%E5%87%BA%E9%83%A8%E5%88%86%E8%A7%A3%E6%9E%90)。
+本文综述 RPS 中 UART 和 GPIO 部分的底层架构，关于标准输出的顶层封装，请参见 [标准输出部分解析](https://github.com/Yradex/RaspberryPi3_OS/wiki/%E6%A0%87%E5%87%86%E8%BE%93%E5%87%BA%E9%83%A8%E5%88%86%E8%A7%A3%E6%9E%90)。
 
 RPS 的 UART 和 GPIO 部分分别声明在 uart.h 和 gpio.h 中。
 
