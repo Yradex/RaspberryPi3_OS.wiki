@@ -15,6 +15,7 @@ RaspberryPi3_OS 是一个将 MIPS 模拟器中的修改版 JOS 操作系统移�
   * [树莓派3 UART 及 GPIO 针脚定义]
 (https://github.com/Yradex/RaspberryPi3_OS/wiki/%E6%A0%91%E8%8E%93%E6%B4%BE3-UART-%E5%8F%8A-GPIO-%E9%92%88%E8%84%9A%E5%AE%9A%E4%B9%89)
 * 内核、Boot 和 printf
+  * [树莓派3 启动过程概述](https://github.com/Yradex/RaspberryPi3_OS/wiki/%E6%A0%91%E8%8E%93%E6%B4%BE3-%E5%90%AF%E5%8A%A8%E8%BF%87%E7%A8%8B%E6%A6%82%E8%BF%B0)
 * 内存管理
 * 进程与异常
 * 系统调用与 fork
