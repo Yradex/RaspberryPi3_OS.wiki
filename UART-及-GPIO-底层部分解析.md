@@ -44,7 +44,7 @@ gpio_set 和 gpio_clr 用于设置和复位指定的 OUTPUT GPIO 端口。默认
 无
 
 ###### 额外信息
-博通的官方文档指出，gpio_set 或 gpio_clr 行为需要 150 条指令的延时方能生效，故我们在修改相关寄存器后调用了 sleep 函数来保证至少 150 条指令的延时，有关 sleep 函数的内容请参见————。
+博通的官方文档指出，gpio_set 或 gpio_clr 行为需要 150 条指令的延时方能生效，故我们在修改相关寄存器后调用了 sleep 函数来保证至少 150 条指令的延时，有关 sleep 函数的内容请参见 [标准系统函数部分解析](https://github.com/Yradex/RaspberryPi3_OS/wiki/%E6%A0%87%E5%87%86%E7%B3%BB%E7%BB%9F%E5%87%BD%E6%95%B0%E9%83%A8%E5%88%86%E8%A7%A3%E6%9E%90)。
 
 gpio_set 或 gpio_clr 的操作对象必须是已经使用 gpio_output_init 初始化过的 GPIO 端口，否则其行为是未定义的。
 
