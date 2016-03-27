@@ -2,7 +2,7 @@
 
 RPS 的 UART 和 GPIO 部分分别声明在 uart.h 和 gpio.h 中。
 
-如需查找 UART 及 GPIO 端口的在 树莓派3 上的具体位置，请参见 [树莓派3 UART 及 GPIO 针脚定义](https://github.com/Yradex/RaspberryPi3_OS/wiki/%E6%A0%91%E8%8E%93%E6%B4%BE3-UART-%E5%8F%8A-GPIO-%E9%92%88%E8%84%9A%E5%AE%9A%E4%B9%89)。
+如需查找 UART 及 GPIO 端口的在 树莓派3 上的具体位置，请参见 [树莓派 3 UART 及 GPIO 针脚定义](https://github.com/Yradex/RaspberryPi3_OS/wiki/%E6%A0%91%E8%8E%93%E6%B4%BE-3-UART-%E5%8F%8A-GPIO-%E9%92%88%E8%84%9A%E5%AE%9A%E4%B9%89)。
 
 ## 函数列表
 | 返回类型 | 函数 | 描述 |
