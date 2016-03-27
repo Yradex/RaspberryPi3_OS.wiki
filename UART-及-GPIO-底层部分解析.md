@@ -2,6 +2,8 @@
 
 UART 和 GPIO 部分分别声明在 uart.h 和 gpio.h 中。
 
+如需查找 UART 及 GPIO 端口的在 树莓派3 上的具体位置，请参见 [树莓派3 UART 及 GPIO 针脚定义](https://github.com/Yradex/RaspberryPi3_OS/wiki/%E6%A0%91%E8%8E%93%E6%B4%BE3-UART-%E5%8F%8A-GPIO-%E9%92%88%E8%84%9A%E5%AE%9A%E4%B9%89)。
+
 ## 函数列表
 | 返回类型 | 函数 | 描述 |
 |---|---|---|
@@ -45,3 +47,44 @@ gpio_set 和 gpio_clr 用于设置和复位指定的 OUTPUT GPIO 端口。默认
 博通的官方文档指出，gpio_set 或 gpio_clr 行为需要 150 条指令的延时方能生效，故我们在修改相关寄存器后调用了 sleep 函数来保证至少 150 条指令的延时，有关 sleep 函数的内容请参见————。
 
 gpio_set 或 gpio_clr 的操作对象必须是已经使用 gpio_output_init 初始化过的 GPIO 端口，否则其行为是未定义的。
+
+#### void uart_init (void)
+###### 简述
+uart_init 用于初始化 UART 所需的 GPIO 端口并设置波特率等参数。
+
+###### 参数
+无
+
+###### 返回值
+无
+
+###### 额外信息
+UART 部分使用了 GPIO14、GPIO15 的 Alternate function 5，即 TXD1、RXD1。有关 UART 寄存器地址布局及其含义，请参见 BCM2835 ARM Peripherals 文档的 13.4 节。
+
+#### unsigned int uart_recv (void)
+###### 简述
+uart_recv 用于从 UART 接收寄存器中获取数据。轮询 LSR 寄存器中的 Data ready 位，直到其值为 1 时，返回 AUX_MU_IO_REG 寄存器的值。
+
+###### 参数
+无
+
+###### 返回值
+UART 接收寄存器的值。
+
+###### 额外信息
+uart_recv 函数目前只用于 DEBUG 用途。
+
+#### void uart_send (unsigned int c)
+###### 简述
+uart_send 用于通过 UART 发送数据。轮询 LSR 寄存器中的 Transmitter empty 位，直到其值为 1 时，将需要发送的数据写入 AUX_MU_IO_REG 寄存器。
+
+###### 参数
+* `unsigned int c`
+
+  需要发送的 unsigned int 值。
+
+###### 返回值
+无
+
+###### 额外信息
+无
