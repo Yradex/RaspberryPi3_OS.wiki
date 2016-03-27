@@ -1,6 +1,6 @@
 ## 关于此项目
 
-RaspberryPi3_OS 是一个将 MIPS 模拟器中的修改版 JOS 操作系统移植到 ARM AArch64 指令集树莓派3B型设备上的教学实践项目。
+RaspberryPi3_OS 是一个将 MIPS 模拟器中的修改版 JOS 操作系统移植到 ARM AArch64 指令集树莓派 3B 型设备上的教学实践项目。
 
 ## 开发环境
 
