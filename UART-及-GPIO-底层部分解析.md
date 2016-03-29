@@ -2,17 +2,17 @@
 
 RPS 的 UART 和 GPIO 部分分别声明在 uart.h 和 gpio.h 中。
 
-如需查找 UART 及 GPIO 端口的在 树莓派3 上的具体位置，请参见 [树莓派 3 UART 及 GPIO 针脚定义](https://github.com/Yradex/RaspberryPi3_OS/wiki/%E6%A0%91%E8%8E%93%E6%B4%BE-3-UART-%E5%8F%8A-GPIO-%E9%92%88%E8%84%9A%E5%AE%9A%E4%B9%89)。
+如需查找 UART 及 GPIO 端口的在树莓派 3 上的具体位置，请参见 [树莓派 3 UART 及 GPIO 针脚定义](https://github.com/Yradex/RaspberryPi3_OS/wiki/%E6%A0%91%E8%8E%93%E6%B4%BE-3-UART-%E5%8F%8A-GPIO-%E9%92%88%E8%84%9A%E5%AE%9A%E4%B9%89)。
 
 ## 函数列表
 | 返回类型 | 函数 | 描述 |
 |---|---|---|
-| void | [gpio_output_init](https://github.com/Yradex/RaspberryPi3_OS/wiki/UART-%E5%8F%8A-GPIO-%E5%BA%95%E5%B1%82%E9%83%A8%E5%88%86%E8%A7%A3%E6%9E%90#void-gpio_output_init-int-n) (int n) | 初始化 GPIO 端口 n 为 OUTPUT |
-| void | [gpio_set](https://github.com/Yradex/RaspberryPi3_OS/wiki/UART-%E5%8F%8A-GPIO-%E5%BA%95%E5%B1%82%E9%83%A8%E5%88%86%E8%A7%A3%E6%9E%90#void-gpio_set-int-n) (int n) | 设置已初始化的 OUTPUT GPIO 端口 n |
-| void | [gpio_clr](https://github.com/Yradex/RaspberryPi3_OS/wiki/UART-%E5%8F%8A-GPIO-%E5%BA%95%E5%B1%82%E9%83%A8%E5%88%86%E8%A7%A3%E6%9E%90#void-gpio_clr-int-n) (int n) | 清除已初始化的 OUTPUT GPIO 端口 n |
-| void | [uart_init](https://github.com/Yradex/RaspberryPi3_OS/wiki/UART-%E5%8F%8A-GPIO-%E5%BA%95%E5%B1%82%E9%83%A8%E5%88%86%E8%A7%A3%E6%9E%90#void-uart_init-void) (void) | 初始化 UART 接口 |
-| unsigned int | [uart_recv](https://github.com/Yradex/RaspberryPi3_OS/wiki/UART-%E5%8F%8A-GPIO-%E5%BA%95%E5%B1%82%E9%83%A8%E5%88%86%E8%A7%A3%E6%9E%90#unsigned-int-uart_recv-void) (void) | 获取 UART 接受寄存器内容 |
-| void | [uart_send](https://github.com/Yradex/RaspberryPi3_OS/wiki/UART-%E5%8F%8A-GPIO-%E5%BA%95%E5%B1%82%E9%83%A8%E5%88%86%E8%A7%A3%E6%9E%90#void-uart_send-unsigned-int-c) (unsigned int c) | 通过 UART 发送内容 c |
+| void | [gpio_output_init](UART_及_GPIO_底层部分解析#void-gpio_output_init-int-n) (int n) | 初始化 GPIO 端口 n 为 OUTPUT |
+| void | [gpio_set](UART_及_GPIO_底层部分解析#void-gpio_set-int-n) (int n) | 设置已初始化的 OUTPUT GPIO 端口 n |
+| void | [gpio_clr](UART_及_GPIO_底层部分解析#void-gpio_clr-int-n) (int n) | 清除已初始化的 OUTPUT GPIO 端口 n |
+| void | [uart_init](UART_及_GPIO_底层部分解析#void-uart_init-void) (void) | 初始化 UART 接口 |
+| unsigned int | [uart_recv](UART_及_GPIO_底层部分解析#unsigned-int-uart_recv-void) (void) | 获取 UART 接受寄存器内容 |
+| void | [uart_send](UART_及_GPIO_底层部分解析#void-uart_send-unsigned-int-c) (unsigned int c) | 通过 UART 发送内容 c |
 
 ## 函数信息
 #### void gpio_output_init (int n)
