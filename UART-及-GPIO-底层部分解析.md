@@ -7,12 +7,12 @@ RPS 的 UART 和 GPIO 部分分别声明在 uart.h 和 gpio.h 中。
 ## 函数列表
 | 返回类型 | 函数 | 描述 |
 |---|---|---|
-| void | [gpio_output_init](UART_及_GPIO_底层部分解析#void-gpio_output_init-int-n) (int n) | 初始化 GPIO 端口 n 为 OUTPUT |
-| void | [gpio_set](UART_及_GPIO_底层部分解析#void-gpio_set-int-n) (int n) | 设置已初始化的 OUTPUT GPIO 端口 n |
-| void | [gpio_clr](UART_及_GPIO_底层部分解析#void-gpio_clr-int-n) (int n) | 清除已初始化的 OUTPUT GPIO 端口 n |
-| void | [uart_init](UART_及_GPIO_底层部分解析#void-uart_init-void) (void) | 初始化 UART 接口 |
-| unsigned int | [uart_recv](UART_及_GPIO_底层部分解析#unsigned-int-uart_recv-void) (void) | 获取 UART 接受寄存器内容 |
-| void | [uart_send](UART_及_GPIO_底层部分解析#void-uart_send-unsigned-int-c) (unsigned int c) | 通过 UART 发送内容 c |
+| void | [gpio_output_init](UART-及-GPIO-底层部分解析#void-gpio_output_init-int-n) (int n) | 初始化 GPIO 端口 n 为 OUTPUT |
+| void | [gpio_set](UART-及-GPIO-底层部分解析#void-gpio_set-int-n) (int n) | 设置已初始化的 OUTPUT GPIO 端口 n |
+| void | [gpio_clr](UART-及-GPIO-底层部分解析#void-gpio_clr-int-n) (int n) | 清除已初始化的 OUTPUT GPIO 端口 n |
+| void | [uart_init](UART-及-GPIO-底层部分解析#void-uart_init-void) (void) | 初始化 UART 接口 |
+| unsigned int | [uart_recv](UART-及-GPIO-底层部分解析#unsigned-int-uart_recv-void) (void) | 获取 UART 接收寄存器内容 |
+| void | [uart_send](UART-及-GPIO-底层部分解析#void-uart_send-unsigned-int-c) (unsigned int c) | 通过 UART 发送内容 c |
 
 ## 函数信息
 #### void gpio_output_init (int n)
